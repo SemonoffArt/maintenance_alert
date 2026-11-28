@@ -1446,6 +1446,66 @@ class ReportGenerator:
                         Сформировано: {datetime.now().strftime('%d.%m.%Y %H:%M:%S')}
                     </div>
                 </div>
+            """
+        )
+        # Памятка: перечень веб-сервисов АСУ ТП (нижняя часть письма)
+        html_parts.append(r"""
+                <hr style="border: none; border-top: 1px solid #cfd8dc; margin: 12px 0;" />
+                <div style="margin-bottom: 8px;">
+                    <span style="font-weight: bold; color: #2c3e50; font-size: 12px;">🌐 Перечень веб-сервисов АСУ ТП</span>
+                </div>
+                <div style="margin-bottom: 8px; color: #333;">
+                    На файловом сервере <strong>ASUTP-FILES-SRV01</strong> (<code>10.100.59.40</code>) запущены следующие веб-приложения:
+                </div>
+                <table style="width: 100%; border-collapse: collapse; font-size: 10px; margin-bottom: 8px;">
+                    <thead>
+                        <tr style="background-color: #2c3e50; color: #ffffff;">
+                            <th style="padding: 6px; text-align: left; border: 1px solid #cfd8dc;">Сервис</th>
+                            <th style="padding: 6px; text-align: left; border: 1px solid #cfd8dc;">Назначение</th>
+                            <th style="padding: 6px; text-align: left; border: 1px solid #cfd8dc;">URL</th>
+                            <th style="padding: 6px; text-align: left; border: 1px solid #cfd8dc;">Каталог</th>
+                            <th style="padding: 6px; text-align: left; border: 1px solid #cfd8dc;">Служба Windows</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td style="padding: 6px; border: 1px solid #cfd8dc; word-break: break-word;"><strong>📈 ECS7Data</strong></td>
+                            <td style="padding: 6px; border: 1px solid #cfd8dc; word-break: break-word;">Сбор данных ЗИФ-1 и веб-отчётность</td>
+                            <td style="padding: 6px; border: 1px solid #cfd8dc; word-break: break-word;"><a href="http://10.100.59.40:5945/" style="color: #18bc9c; text-decoration: none;">http://10.100.59.40:5945/</a></td>
+                            <td style="padding: 6px; border: 1px solid #cfd8dc; word-break: break-word;"><code>D:\asutp_web_services\ECS7Data\</code></td>
+                            <td style="padding: 6px; border: 1px solid #cfd8dc; word-break: break-word;"><code>ASUTP_ECS7DATAWEB</code></td>
+                        </tr>
+                        <tr style="background-color: #f9f9f9;">
+                            <td style="padding: 6px; border: 1px solid #cfd8dc; word-break: break-word;"><strong>🔍 ecs7search</strong></td>
+                            <td style="padding: 6px; border: 1px solid #cfd8dc; word-break: break-word;">Поиск тегов ЗИФ-1/2 на мнемосхемах и электросхемах</td>
+                            <td style="padding: 6px; border: 1px solid #cfd8dc; word-break: break-word;"><a href="http://10.100.59.40:5942/" style="color: #18bc9c; text-decoration: none;">http://10.100.59.40:5942/</a></td>
+                            <td style="padding: 6px; border: 1px solid #cfd8dc; word-break: break-word;"><code>D:\asutp_web_services\ecs7search\</code></td>
+                            <td style="padding: 6px; border: 1px solid #cfd8dc; word-break: break-word;"><code>ASUTP_ECS7SEARCH</code></td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 6px; border: 1px solid #cfd8dc; word-break: break-word;"><strong>PIDCalculator</strong></td>
+                            <td style="padding: 6px; border: 1px solid #cfd8dc; word-break: break-word;">Настройка регулятора по данным процесса</td>
+                            <td style="padding: 6px; border: 1px solid #cfd8dc; word-break: break-word;"><a href="http://10.100.59.40:5943/" style="color: #18bc9c; text-decoration: none;">http://10.100.59.40:5943/</a></td>
+                            <td style="padding: 6px; border: 1px solid #cfd8dc; word-break: break-word;"><code>D:\asutp_web_services\pid_calculator\</code></td>
+                            <td style="padding: 6px; border: 1px solid #cfd8dc; word-break: break-word;"><code>ASUTP_PID_CALC_WEB</code></td>
+                        </tr>
+                        <tr style="background-color: #f9f9f9;">
+                            <td style="padding: 6px; border: 1px solid #cfd8dc; word-break: break-word;"><strong>▲ Конус</strong></td>
+                            <td style="padding: 6px; border: 1px solid #cfd8dc; word-break: break-word;">Построение конусов, расчёт объёма и массы руды</td>
+                            <td style="padding: 6px; border: 1px solid #cfd8dc; word-break: break-word;"><a href="http://10.100.59.40:5000/" style="color: #18bc9c; text-decoration: none;">http://10.100.59.40:5000/</a></td>
+                            <td style="padding: 6px; border: 1px solid #cfd8dc; word-break: break-word;"><code>D:\asutp_web_services\cone\</code></td>
+                            <td style="padding: 6px; border: 1px solid #cfd8dc; word-break: break-word;"><code>ASUTP_WEB_CONE</code></td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 6px; border: 1px solid #cfd8dc; word-break: break-word;"><strong>🔧 Обезьяна</strong></td>
+                            <td style="padding: 6px; border: 1px solid #cfd8dc; word-break: break-word;">Обслуживание оборудования АСУ ТП</td>
+                            <td style="padding: 6px; border: 1px solid #cfd8dc; word-break: break-word;"><a href="http://10.100.59.40:5940/" style="color: #18bc9c; text-decoration: none;">http://10.100.59.40:5940/</a></td>
+                            <td style="padding: 6px; border: 1px solid #cfd8dc; word-break: break-word;"><code>Y:\Обслуживание оборудования АСУТП</code></td>
+                            <td style="padding: 6px; border: 1px solid #cfd8dc; word-break: break-word;"><code>ASUTPMaintenanceServer</code></td>
+                        </tr>
+                    </tbody>
+                </table>
+
             </div>
             """
         )
