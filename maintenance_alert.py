@@ -1483,7 +1483,7 @@ class ReportGenerator:
                             <td style="padding: 6px; border: 1px solid #cfd8dc; word-break: break-word;"><code>ASUTP_ECS7SEARCH</code></td>
                         </tr>
                         <tr>
-                            <td style="padding: 6px; border: 1px solid #cfd8dc; word-break: break-word;"><strong>PIDCalculator</strong></td>
+                            <td style="padding: 6px; border: 1px solid #cfd8dc; word-break: break-word;"><strong>🧮 PIDCalculator</strong></td>
                             <td style="padding: 6px; border: 1px solid #cfd8dc; word-break: break-word;">Настройка регулятора по данным процесса</td>
                             <td style="padding: 6px; border: 1px solid #cfd8dc; word-break: break-word;"><a href="http://10.100.59.40:5943/" style="color: #18bc9c; text-decoration: none;">http://10.100.59.40:5943/</a></td>
                             <td style="padding: 6px; border: 1px solid #cfd8dc; word-break: break-word;"><code>D:\asutp_web_services\pid_calculator\</code></td>
