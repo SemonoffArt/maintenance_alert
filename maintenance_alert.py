@@ -21,8 +21,8 @@ from typing import Dict, List, Tuple, Optional, Any, NamedTuple
 # --- 1. Конфигурация и константы ---
 class Config:
     """Класс для хранения всех конфигурационных данных."""
-    VERSION = "2.7.1"
-    RELEASE_DATE = "07.05.2026"
+    VERSION = "2.7.2"
+    RELEASE_DATE = "26.12.2026"
 
     PROGRAM_DIR = Path(__file__).parent.absolute()
     DATA_DIR = PROGRAM_DIR / "data"
@@ -1475,6 +1475,14 @@ class ReportGenerator:
                             <td style="padding: 6px; border: 1px solid #cfd8dc; word-break: break-word;"><code>D:\asutp_web_services\ECS7Data\</code></td>
                             <td style="padding: 6px; border: 1px solid #cfd8dc; word-break: break-word;"><code>ASUTP_ECS7DATAWEB</code></td>
                         </tr>
+                        
+                        <tr>
+                            <td style="padding: 6px; border: 1px solid #cfd8dc; word-break: break-word;"><strong>📈 ECS8PLG</strong></td>
+                            <td style="padding: 6px; border: 1px solid #cfd8dc; word-break: break-word;">PLG отчёты ЗИФ2 и не только</td>
+                            <td style="padding: 6px; border: 1px solid #cfd8dc; word-break: break-word;"><a href="https://10.100.59.55:2561/" style="color: #18bc9c; text-decoration: none;">http://10.100.59.55:2561/</a></td>
+                            <td style="padding: 6px; border: 1px solid #cfd8dc; word-break: break-word;">PDM SVR <code> E:\ECS8Reports</code></td>
+                            <td style="padding: 6px; border: 1px solid #cfd8dc; word-break: break-word;">Планировщик: <code>"ECS8 reports web"</code> </td>
+                        </tr>                        
                         <tr style="background-color: #f9f9f9;">
                             <td style="padding: 6px; border: 1px solid #cfd8dc; word-break: break-word;"><strong>🔍 ecs7search</strong></td>
                             <td style="padding: 6px; border: 1px solid #cfd8dc; word-break: break-word;">Поиск тегов ЗИФ-1/2 на мнемосхемах и электросхемах</td>
@@ -1503,6 +1511,7 @@ class ReportGenerator:
                             <td style="padding: 6px; border: 1px solid #cfd8dc; word-break: break-word;"><code>Y:\Обслуживание оборудования АСУТП</code></td>
                             <td style="padding: 6px; border: 1px solid #cfd8dc; word-break: break-word;"><code>ASUTPMaintenanceServer</code></td>
                         </tr>
+                        
                     </tbody>
                 </table>
 
